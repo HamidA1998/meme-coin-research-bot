@@ -1,0 +1,58 @@
+{
+  "wallets": [
+    {
+      "address": "example-winning-wallet-1",
+      "label": "Example strong wallet",
+      "trades": [
+        {
+          "side": "buy",
+          "tokenAddress": "token-a",
+          "symbol": "ALPHA",
+          "timestamp": "2026-05-01T09:00:00.000Z",
+          "usdValue": 100,
+          "tokenQuantity": 100000
+        },
+        {
+          "side": "sell",
+          "tokenAddress": "token-a",
+          "symbol": "ALPHA",
+          "timestamp": "2026-05-01T10:20:00.000Z",
+          "usdValue": 168,
+          "tokenQuantity": 100000
+        },
+        {
+          "side": "buy",
+          "tokenAddress": "token-b",
+          "symbol": "BETA",
+          "timestamp": "2026-05-02T11:00:00.000Z",
+          "usdValue": 100,
+          "tokenQuantity": 100000
+        },
+        {
+          "side": "sell",
+          "tokenAddress": "token-b",
+          "symbol": "BETA",
+          "timestamp": "2026-05-02T12:05:00.000Z",
+          "usdValue": 92,
+          "tokenQuantity": 100000
+        },
+        {
+          "side": "buy",
+          "tokenAddress": "token-c",
+          "symbol": "GAMMA",
+          "timestamp": "2026-05-03T08:00:00.000Z",
+          "usdValue": 100,
+          "tokenQuantity": 100000
+        },
+        {
+          "side": "sell",
+          "tokenAddress": "token-c",
+          "symbol": "GAMMA",
+          "timestamp": "2026-05-03T09:10:00.000Z",
+          "usdValue": 145,
+          "tokenQuantity": 100000
+        }
+      ]
+    }
+  ]
+}
